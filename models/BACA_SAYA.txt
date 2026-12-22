@@ -1,0 +1,1 @@
+Taruh file model di sini dengan nama <id>.glb, misalnya raka.glb. Game dan galeri otomatis memakainya setelah halaman dimuat ulang.
